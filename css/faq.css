@@ -1,0 +1,115 @@
+.faq-content {
+    display: flex;
+    gap: 4.5rem;
+    justify-content: space-between;
+}
+
+
+
+.faq-title {
+    text-transform: uppercase;
+    /* 132px */
+    font-size: 8.25rem;
+    line-height: 85%;
+    color: var(--navy);
+}
+
+.content-left {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+.faq-item {
+    display: flex;
+    padding: 26px 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    align-self: stretch;
+    border-bottom: 1.5px solid var(--black);
+}
+
+.faq-number {
+    color: var(--black);
+    font-family: "Sofia Sans Condensed";
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 800;
+}
+
+.faq-question {
+    color: var(--black);
+    font-family: "Sofia Sans Condensed";
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0;
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    gap: 1rem;
+}
+
+.faq-question:focus-visible {
+    outline: 2px solid var(--navy);
+    outline-offset: 6px;
+}
+
+.faq-left {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+
+.faq-answer {
+    align-self: stretch;
+    padding-left: 46px;
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.4s ease;
+}
+
+.faq-answer-inner {
+    overflow: hidden;
+}
+
+.faq-item.is-open .faq-answer {
+    grid-template-rows: 1fr;
+}
+
+.open-btn {
+    display: flex;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 999px;
+    border: 1.5px solid var(--navy);
+    background: none;
+    font-weight: 400;
+    transition: 0.3s ease;
+}
+
+.open-btn.is-open {
+    background: var(--cool-pink);
+}
+
+@media (max-width: 1024px) {
+    .faq-content {
+        flex-direction: column;
+    }
+    .content-left {
+        align-items: center;
+        text-align: center;
+    }
+     .header button{
+        display: none;
+    }
+}

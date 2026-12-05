@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Sofia+Sans+Condensed:ital,wght@0,1..1000;1,1..1000&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap');
+
+:root {
+    /* main */
+    --grey: #D8D2DB;
+
+    /* secondary */
+    --cool-pink: #F237E0;
+    --warm-pink: #FD19A1;
+
+    /* accent */
+    --navy: #1E054E;
+
+    /* base */
+    --black: #171716;
+    --white: #F6F6F6;
+
+    /* tertiary */
+    --light-blue: #CDE7FA;
+    --light-pink: #E6B1C7;
+}
+
+body {
+    background-color: var(--white);
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main {
+    padding: 72px 80px 72px 80px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    margin: 0;
+    /* black */
+}
+
+h4 {
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 1rem;
+    margin: 0;
+    /* extra bold */
+}
+
+p {
+    font-family: "Sofia Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* form input box
+
+background-color: var(--white);
+border: var(--black) solid 1.5px;
+height: 52px;
+
+ */
+
+input {
+    background-color: var(--white);
+    border: var(--black) solid 1.5px;
+    height: 52px;
+    border-radius: 6px;
+    margin: 0;
+    padding: 0px 8px;
+}
+
+label {
+    color: var(--black);
+    font-family: "Sofia Sans Condensed";
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 1px;
+    margin: 0;
+
+}
+
+textarea {
+    background-color: var(--white);
+    border: var(--black) solid 1.5px;
+    min-height: 50px;
+    max-width: 100%;
+    border-radius: 6px;
+    margin: 0;
+    padding: 8px;
+}
+
+.note {
+    font-family: "Nanum Pen Script";
+    font-size: 1.625rem;
+    color: var(--navy);
+    font-weight: 400;
+}
+
+.btn-pink {
+    display: flex;
+    padding: 16px 28px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    background-color: var(--warm-pink);
+    border: 2px solid var(--navy);
+    color: var(--navy);
+    font-family: "Sofia Sans Condensed";
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    width: fit-content;
+    cursor: pointer;
+}
+
+/* nav */
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--white);
+    align-items: center;
+    padding: 20px 80px;
+    
+}
+
+.logo {
+    width: 200px;
+    height: 40px;
+    background: #cacac9;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--navy);
+    font-family: "Sofia Sans Condensed";
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.btn-navy {
+    background-color: var(--navy);
+    display: flex;
+    padding: 16px 28px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    border: none;
+    color: var(--white);
+    font-family: "Sofia Sans Condensed";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+
+/* footer */
+.footer {
+    padding: 48px 80px;
+    background-color: var(--black);
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    display: flex;
+}
+
+.footer p {
+    font-family: "Sofia Sans Condensed";
+
+    color: var(--grey);
+    font-weight: 300;
+    font-size: 16px;
+
+}
+
+.footer-links {
+    display: flex;
+    gap: 28px;
+}
+
+.footer-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-family: "Sofia Sans Condensed";
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: normal;
+    letter-spacing: 1px;
+}
+@media (max-width: 1024px) {
+    .footer {
+        flex-direction: column;
+        gap: 16px;
+    }
+   
+}

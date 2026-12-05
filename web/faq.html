@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current | FAQ</title>
+    <link rel="stylesheet" href="../css/faq.css">
+    <link rel="stylesheet" href="../css/global.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo"></div>
+
+
+        <nav class="nav-links" id="site-nav">
+            <a href="#">next show</a>
+            <a href="#">spotlight</a>
+            <a href="#">gallery</a>
+            <a href="faq.html">faq</a>
+            <a href="volunteer.html">volunteer</a>
+        </nav>
+        <button type="button" class="btn-navy">rsvp next event</button>
+    </header>
+
+
+    <main class="faq-content">
+        <section class="content-left">
+
+            <h1 class="faq-title">The <br> faq</h1>
+            <p>Everything you need to know before your first current experience.</p>
+            <p>Still stuck? Message us at @current.yvr.</p>
+        </section>
+
+        <section class="faq-container">
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-1">
+                    <span class="faq-left">
+                        <span class="faq-number">01</span>
+                        HOW DO I FIND OUT WHERE THE SHOW IS?
+                    </span>
+                    <span class="open-btn" aria-hidden="true">
+                        <span class="icon">&plus;</span>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-1">
+                    <div class="faq-answer-inner">
+                        <p>Some locations are announced ahead of time. Others stay a secret until show day. Follow our
+                            socials, check your inbox, and stay curious. The best nights aren't always easy to find.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-2">
+                    <span class="faq-left">
+                        <span class="faq-number">02</span>
+                        HOW DO TICKETS WORK?
+                    </span>
+                    <span class="open-btn" aria-hidden="true">
+                        <span class="icon">&plus;</span>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-2">
+                    <div class="faq-answer-inner">
+                        <p>Tickets are first come, first served and space is limited. Once they're gone, they're gone.
+                            Grab
+                            yours early!</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-3">
+                    <span class="faq-left">
+                        <span class="faq-number">03</span>
+                        I MAKE MUSIC. CAN I PLAY A SHOW?
+                    </span>
+                    <span class="open-btn" aria-hidden="true">
+                        <span class="icon">&plus;</span>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-3">
+                    <div class="faq-answer-inner">
+                        <p>Maybe. We're always looking for artists pushing boundaries and building community. Send us
+                            your
+                            music, tell us your story, and we'll be in touch if it's a fit.</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-4">
+                    <span class="faq-left">
+                        <span class="faq-number">04</span>
+                        ARE SHOWS ALL AGES?
+                    </span>
+                    <span class="open-btn" aria-hidden="true">
+                        <span class="icon">&plus;</span>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-4">
+                    <div class="faq-answer-inner">
+                        <p>It depends on the venue. Some shows welcome everyone, while others are 19+. Check the event
+                            details before you make plans.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-5">
+                    <span class="faq-left">
+                        <span class="faq-number">05</span>
+                        CAN I TAKE PHOTOS AND VIDEO?
+                    </span>
+                    <span class="open-btn" aria-hidden="true">
+                        <span class="icon">&plus;</span>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-5">
+                    <div class="faq-answer-inner">
+                        <p>Absolutely. Capture the moment, tag the artists, and share the love. Just don't spend the
+                            entire
+                            show watching it through your phone screen.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-6">
+                    <span class="faq-left">
+                        <span class="faq-number">06</span>
+                        HOW CAN I SPONSOR OR PARTNER WITH YOU?
+                    </span>
+                    <span class="open-btn" aria-hidden="true">
+                        <span class="icon">&plus;</span>
+                    </span>
+                </button>
+                <div class="faq-answer" id="faq-6">
+                    <div class="faq-answer-inner">
+                        <p>We're always interested in collaborating with brands, organizations, and people who care
+                         about
+                            music, culture, and community. If that sounds like you, let's talk.</p>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="logo"></div>
+        <nav class="footer-links">
+            <a href="faq.html">faq</a>
+            <a href="volunteer.html">volunteer</a>
+            <a href="#">@current.yvr</a>
+            <a href="#">contact</a>
+        </nav>
+        <p>Student-led · Vancouver, BC</p>
+    </footer>
+
+    <script>
+        // used claude for the FAQ menu
+        // Claude: start
+        const items = document.querySelectorAll('.faq-item');
+
+        function setOpen(item, open) {
+            item.classList.toggle('is-open', open);
+            item.querySelector('.faq-question').setAttribute('aria-expanded', String(open));
+            item.querySelector('.open-btn').classList.toggle('is-open', open);
+            item.querySelector('.icon').textContent = open ? '\u2212' : '+';
+        }
+
+        items.forEach((item) => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isOpen = item.classList.contains('is-open');
+                items.forEach((other) => setOpen(other, other === item && !isOpen));
+            });
+        });
+        // Claude: end
+    </script>
+</body>
+
+
+</html>
