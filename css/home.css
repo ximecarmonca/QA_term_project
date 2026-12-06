@@ -1,0 +1,422 @@
+/* HOME PAGE STYLES
+   Uses the colours and fonts from global.css */
+
+
+/* global.css gives main padding, but the home page has
+   full width coloured sections, so each section gets its own padding */
+main.home {
+    padding: 0;
+}
+
+.home section {
+    padding: 72px 80px;
+}
+
+
+/* ---------- shared bits on this page ---------- */
+
+/* big navy headings, same style as the FAQ and volunteer titles */
+.home-title {
+    text-transform: uppercase;
+    font-size: 8.25rem;
+    line-height: 85%;
+    color: var(--navy);
+}
+
+.section-title {
+    text-transform: uppercase;
+    font-size: 4.5rem;
+    line-height: 90%;
+    color: var(--navy);
+    margin: 12px 0 40px;
+}
+
+/* little boxed label, same look as .volunteer-label */
+.home-label {
+    display: inline-flex;
+    border: var(--black) 1.5px solid;
+    padding: 8px 12px;
+    color: var(--black);
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 800;
+    font-size: 0.8125rem;
+    width: fit-content;
+}
+
+/* outline button to go next to .btn-pink and .btn-navy */
+.btn-outline {
+    display: flex;
+    padding: 16px 28px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    border: 2px solid var(--navy);
+    background: none;
+    color: var(--navy);
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    width: fit-content;
+}
+
+/* links styled as buttons need the underline removed */
+.home .btn-pink,
+.home .btn-navy {
+    text-decoration: none;
+}
+
+/* hover states for buttons */
+.home .btn-pink:hover,
+.home .btn-navy:hover,
+.btn-outline:hover {
+    transform: translateY(-2px);
+    box-shadow: 3px 3px 0 var(--navy);
+}
+
+/* polaroid style photo frame */
+.polaroid {
+    background-color: #FFF;
+    border: 1.5px solid var(--black);
+    padding: 12px;
+    transform: rotate(-2deg);
+}
+
+/* grey box standing in for a photo */
+.photo {
+    background-color: var(--black);
+    color: var(--grey);
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+
+/* ---------- HERO ---------- */
+
+.hero {
+    display: flex;
+    gap: 4.5rem;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 55%;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.hero-right {
+    width: 40%;
+}
+
+/* dark poster */
+.poster {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 48px 40px;
+    transform: rotate(3deg);
+    position: relative;   /* lets the sticker sit on top of it */
+}
+
+.poster h2 {
+    font-size: 2.75rem;
+    text-transform: uppercase;
+    line-height: 1.1;
+}
+
+/* placeholder for the CURRENT logo image */
+.poster-logo {
+    background-color: var(--cool-pink);
+    height: 80px;
+    width: 80%;
+    margin: 24px 0;
+}
+
+.sticker {
+    position: absolute;
+    left: -20px;
+    bottom: 24px;
+    background-color: var(--cool-pink);
+    color: var(--navy);
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 800;
+    font-size: 0.8rem;
+    padding: 8px 12px;
+    transform: rotate(-10deg);
+}
+
+.hero-right .note {
+    text-align: right;
+    margin-top: 28px;
+}
+
+
+/* ---------- WHERE WE POP UP ---------- */
+
+.home .popup {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1.5px solid var(--black);
+    border-bottom: 1.5px solid var(--black);
+    padding: 28px 80px;
+}
+
+.popup-tags {
+    display: flex;
+    gap: 12px;
+}
+
+.popup-tag {
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: 1.5px solid var(--navy);
+    border-radius: 999px;
+    padding: 10px 20px;
+    color: var(--navy);
+}
+
+.popup-tag.active {
+    background-color: var(--cool-pink);
+}
+
+
+/* ---------- ARTIST SPOTLIGHT ---------- */
+
+.spotlight-row {
+    display: flex;
+    gap: 4.5rem;
+    align-items: flex-start;
+}
+
+.spotlight .polaroid {
+    width: 35%;
+}
+
+.artist-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 60%;
+}
+
+.artist-info h3 {
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    color: var(--navy);
+}
+
+.artist-tags,
+.artist-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+
+/* ---------- NEXT EVENT ---------- */
+
+.event {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+.event .section-title {
+    color: var(--white);
+}
+
+.event p,
+.event li {
+    color: var(--grey);
+    line-height: 1.8;
+}
+
+.event-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.event-row {
+    display: flex;
+    gap: 4.5rem;
+}
+
+.event-info {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.event ul {
+    font-family: "Sofia Sans", sans-serif;
+    margin: 0 0 12px;
+}
+
+.map-box {
+    width: 50%;
+    border: 1.5px solid var(--grey);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+}
+
+.stamp {
+    background-color: var(--cool-pink);
+    color: var(--navy);
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 12px 24px;
+    transform: rotate(-6deg);
+}
+
+
+/* ---------- GALLERY ---------- */
+
+.gallery-row {
+    display: flex;
+    gap: 24px;
+}
+
+.gallery .polaroid {
+    width: 25%;
+}
+
+/* tilt every other photo the other way */
+.gallery .polaroid:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.gallery .note {
+    text-align: center;
+}
+
+
+/* ---------- SPONSORS ---------- */
+
+.home .sponsors {
+    border-top: 1.5px solid var(--black);
+}
+
+.sponsor-row {
+    display: flex;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.sponsor {
+    flex: 1;
+    height: 72px;
+    background-color: var(--black);
+    color: var(--grey);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+
+/* ---------- SIGN UP ---------- */
+
+.signup {
+    background-color: var(--cool-pink);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4.5rem;
+}
+
+.signup .section-title {
+    font-size: 5.5rem;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 45%;
+}
+
+.signup-field {
+    display: flex;
+    gap: 10px;
+}
+
+.signup-field input {
+    flex: 1;
+}
+
+
+/* ---------- TABLET AND PHONE ---------- */
+/* same 1024px breakpoint the other pages use */
+
+@media (max-width: 1024px) {
+    .home section,
+    .home .popup {
+        padding: 48px 24px;
+    }
+
+    .hero,
+    .home .popup,
+    .spotlight-row,
+    .event-row,
+    .event-top,
+    .signup,
+    .gallery-row,
+    .sponsor-row {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .hero-left,
+    .hero-right,
+    .spotlight .polaroid,
+    .artist-info,
+    .event-info,
+    .map-box,
+    .gallery .polaroid,
+    .signup-form {
+        width: 100%;
+    }
+
+    .popup-tags {
+        flex-wrap: wrap;
+    }
+
+    .home-title {
+        font-size: 5rem;
+    }
+
+    .section-title,
+    .signup .section-title {
+        font-size: 3rem;
+    }
+
+    .sponsor {
+        width: 100%;
+        flex: none;
+    }
+}
