@@ -6,6 +6,7 @@
    full width coloured sections, so each section gets its own padding */
 main.home {
     padding: 0;
+    color: var(--black);   /* global.css never sets a text colour, so set one here */
 }
 
 .home section {
@@ -29,18 +30,6 @@ main.home {
     line-height: 90%;
     color: var(--navy);
     margin: 12px 0 40px;
-}
-
-/* little boxed label, same look as .volunteer-label */
-.home-label {
-    display: inline-flex;
-    border: var(--black) 1.5px solid;
-    padding: 8px 12px;
-    color: var(--black);
-    font-family: "Sofia Sans Condensed", sans-serif;
-    font-weight: 800;
-    font-size: 0.8125rem;
-    width: fit-content;
 }
 
 /* outline button to go next to .btn-pink and .btn-navy */
@@ -76,26 +65,17 @@ main.home {
     box-shadow: 3px 3px 0 var(--navy);
 }
 
-/* polaroid style photo frame */
-.polaroid {
-    background-color: #FFF;
-    border: 1.5px solid var(--black);
-    padding: 12px;
-    transform: rotate(-2deg);
+/* photos (the polaroid frame is already part of each image) */
+.hero-photo,
+.gallery-row img,
+.feature-photo img {
+    width: 100%;
+    display: block;
 }
 
-/* grey box standing in for a photo */
-.photo {
-    background-color: var(--black);
-    color: var(--grey);
-    aspect-ratio: 1 / 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-family: "Sofia Sans Condensed", sans-serif;
-    font-size: 0.8rem;
-    letter-spacing: 1px;
-    margin-bottom: 8px;
+/* header button is now a link */
+.header a.btn-navy {
+    text-decoration: none;
 }
 
 
@@ -115,6 +95,14 @@ main.home {
     width: 55%;
 }
 
+/* the smaller middle line of the headline */
+.home-sub {
+    display: block;
+    font-size: 3rem;
+    line-height: 1;
+    margin: 8px 0;
+}
+
 .hero-buttons {
     display: flex;
     gap: 12px;
@@ -122,235 +110,237 @@ main.home {
 
 .hero-right {
     width: 40%;
-}
-
-/* dark poster */
-.poster {
-    background-color: var(--black);
-    color: var(--white);
-    padding: 48px 40px;
-    transform: rotate(3deg);
-    position: relative;   /* lets the sticker sit on top of it */
-}
-
-.poster h2 {
-    font-size: 2.75rem;
-    text-transform: uppercase;
-    line-height: 1.1;
-}
-
-/* placeholder for the CURRENT logo image */
-.poster-logo {
-    background-color: var(--cool-pink);
-    height: 80px;
-    width: 80%;
-    margin: 24px 0;
+    position: relative;   /* lets the stickers sit on top of the photo */
 }
 
 .sticker {
     position: absolute;
-    left: -20px;
-    bottom: 24px;
-    background-color: var(--cool-pink);
+    width: 45%;
+}
+
+.sticker-ticket {
+    right: -8%;
+    bottom: 12%;
+}
+
+.sticker-verified {
+    right: 6%;
+    bottom: -8%;
+}
+
+
+/* ---------- GENRES ---------- */
+
+.genre-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.genre-row img {
+    width: 15%;
+}
+
+
+/* ---------- LABEL BARS ---------- */
+/* the "this month's current experience" strip */
+
+.home .bar {
+    border-top: 1.5px solid var(--black);
+    border-bottom: 1.5px solid var(--black);
+    padding: 20px 80px;
+}
+
+
+/* ---------- SPOTLIGHT + NEXT EVENT ---------- */
+/* both use the same row: photo | info | field notes */
+
+.feature-row {
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+}
+
+.feature-photo {
+    width: 28%;
+    position: relative;   /* lets the stamp sit on top of the map */
+}
+
+.feature-info {
+    width: 42%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.feature-info .section-title {
+    font-size: 3.5rem;
+    margin: 0;
+}
+
+.feature-side {
+    width: 22%;
+}
+
+.feature-side ul {
+    font-family: "Sofia Sans", sans-serif;
+    margin: 8px 0 20px 20px;
+}
+
+.side-sticker {
+    width: 80%;
+}
+
+.tag {
+    background-color: var(--warm-pink);
     color: var(--navy);
     font-family: "Sofia Sans Condensed", sans-serif;
     font-weight: 800;
     font-size: 0.8rem;
-    padding: 8px 12px;
-    transform: rotate(-10deg);
+    text-transform: uppercase;
+    padding: 4px 10px;
+    width: fit-content;
 }
 
-.hero-right .note {
-    text-align: right;
-    margin-top: 28px;
-}
-
-
-/* ---------- WHERE WE POP UP ---------- */
-
-.home .popup {
+.meta {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-top: 1.5px solid var(--black);
-    border-bottom: 1.5px solid var(--black);
-    padding: 28px 80px;
-}
-
-.popup-tags {
-    display: flex;
-    gap: 12px;
-}
-
-.popup-tag {
+    gap: 20px;
+    flex-wrap: wrap;
     font-family: "Sofia Sans Condensed", sans-serif;
     font-weight: 700;
     text-transform: uppercase;
-    border: 1.5px solid var(--navy);
-    border-radius: 999px;
-    padding: 10px 20px;
-    color: var(--navy);
+    text-decoration: underline;
 }
 
-.popup-tag.active {
-    background-color: var(--cool-pink);
-}
-
-
-/* ---------- ARTIST SPOTLIGHT ---------- */
-
-.spotlight-row {
-    display: flex;
-    gap: 4.5rem;
-    align-items: flex-start;
-}
-
-.spotlight .polaroid {
-    width: 35%;
-}
-
-.artist-info {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    width: 60%;
-}
-
-.artist-info h3 {
-    font-size: 3.5rem;
-    text-transform: uppercase;
-    color: var(--navy);
-}
-
-.artist-tags,
-.artist-buttons {
+.pills,
+.feature-buttons {
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
 }
 
-
-/* ---------- NEXT EVENT ---------- */
-
-.event {
-    background-color: var(--black);
-    color: var(--white);
+.pill {
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 800;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    border: 1.5px solid var(--navy);
+    padding: 4px 10px;
+    color: var(--navy);
 }
 
-.event .section-title {
-    color: var(--white);
+.pill-pink {
+    background-color: var(--light-pink);
 }
 
-.event p,
-.event li {
-    color: var(--grey);
-    line-height: 1.8;
+.pill-blue {
+    background-color: var(--light-blue);
 }
 
-.event-top {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 40px;
+/* "see the location day of" stamp over the map */
+.stamp {
+    position: absolute;
+    left: -8%;
+    right: -4%;
+    top: 40%;
+    background-color: var(--grey);
+    border: 2px dashed var(--black);
+    border-radius: 8px;
+    color: var(--black);
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 900;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 10px;
+    transform: rotate(-6deg);
 }
 
-.event-row {
-    display: flex;
-    gap: 4.5rem;
+.spots {
+    text-align: center;
 }
 
-.event-info {
-    width: 50%;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-.event ul {
-    font-family: "Sofia Sans", sans-serif;
-    margin: 0 0 12px;
-}
-
-.map-box {
-    width: 50%;
-    border: 1.5px solid var(--grey);
+.spots-circle {
+    width: 170px;
+    height: 170px;
+    border: 2px solid var(--black);
+    border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 300px;
-}
-
-.stamp {
-    background-color: var(--cool-pink);
-    color: var(--navy);
+    margin: 8px auto 0;
     font-family: "Sofia Sans Condensed", sans-serif;
-    font-weight: 800;
-    font-size: 1.5rem;
-    text-transform: uppercase;
-    text-align: center;
-    padding: 12px 24px;
-    transform: rotate(-6deg);
+    font-weight: 900;
+    font-size: 4rem;
 }
 
 
 /* ---------- GALLERY ---------- */
 
 .gallery-row {
-    display: flex;
-    gap: 24px;
-}
-
-.gallery .polaroid {
-    width: 25%;
-}
-
-/* tilt every other photo the other way */
-.gallery .polaroid:nth-child(even) {
-    transform: rotate(2deg);
-}
-
-.gallery .note {
-    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
 }
 
 
 /* ---------- SPONSORS ---------- */
 
 .home .sponsors {
+    display: flex;
+    align-items: center;
+    gap: 40px;
     border-top: 1.5px solid var(--black);
 }
 
 .sponsor-row {
     display: flex;
     gap: 18px;
-    margin-top: 20px;
 }
 
-.sponsor {
-    flex: 1;
-    height: 72px;
-    background-color: var(--black);
-    color: var(--grey);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-family: "Sofia Sans Condensed", sans-serif;
-    font-size: 0.8rem;
-    letter-spacing: 1px;
+.sponsor-row img {
+    width: 108px;
+    height: 108px;
+    object-fit: contain;
 }
 
 
 /* ---------- SIGN UP ---------- */
 
 .signup {
-    background-color: var(--cool-pink);
+    background-color: var(--navy);
+    color: var(--white);
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 4.5rem;
 }
 
+.signup-left {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
 .signup .section-title {
     font-size: 5.5rem;
+    color: var(--white);
+    margin: 0;
+}
+
+.no-spam {
+    background-color: var(--grey);
+    border: 2px solid var(--black);
+    border-radius: 999px;
+    color: var(--black);
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    padding: 10px 24px;
+    width: fit-content;
+    transform: rotate(-4deg);
 }
 
 .signup-form {
@@ -358,6 +348,13 @@ main.home {
     flex-direction: column;
     gap: 8px;
     width: 45%;
+}
+
+.signup-form label {
+    color: var(--white);
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 800;
+    font-size: 0.8rem;
 }
 
 .signup-field {
@@ -369,45 +366,62 @@ main.home {
     flex: 1;
 }
 
+.signup-link {
+    color: var(--warm-pink);
+    font-family: "Sofia Sans Condensed", sans-serif;
+}
+
 
 /* ---------- TABLET AND PHONE ---------- */
 /* same 1024px breakpoint the other pages use */
 
 @media (max-width: 1024px) {
     .home section,
-    .home .popup {
+    .home .bar {
         padding: 48px 24px;
     }
 
+    .home .bar {
+        padding: 20px 24px;
+    }
+
     .hero,
-    .home .popup,
-    .spotlight-row,
-    .event-row,
-    .event-top,
+    .feature-row,
     .signup,
-    .gallery-row,
+    .home .sponsors,
     .sponsor-row {
         flex-direction: column;
+        align-items: flex-start;
         gap: 32px;
     }
 
     .hero-left,
     .hero-right,
-    .spotlight .polaroid,
-    .artist-info,
-    .event-info,
-    .map-box,
-    .gallery .polaroid,
+    .feature-photo,
+    .feature-info,
+    .feature-side,
     .signup-form {
         width: 100%;
     }
 
-    .popup-tags {
+    .genre-row {
         flex-wrap: wrap;
+    }
+
+    .genre-row img {
+        width: 30%;
+    }
+
+    .gallery-row {
+        grid-template-columns: 1fr;
     }
 
     .home-title {
         font-size: 5rem;
+    }
+
+    .home-sub {
+        font-size: 2rem;
     }
 
     .section-title,
@@ -415,8 +429,7 @@ main.home {
         font-size: 3rem;
     }
 
-    .sponsor {
-        width: 100%;
-        flex: none;
+    .header a.btn-navy {
+        display: none;
     }
 }
