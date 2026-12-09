@@ -13,12 +13,19 @@
 <body>
 
     <!-- NAV (same as the other pages) -->
-    <header class="header">
-        <div class="logo"></div>
+      <header class="header">
+        <a href="home.html"> <img src="../stickers/logo/LOGO.png" alt="Current logo" class="logo"></a>
+
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
         <nav class="nav-links">
-            <a href="#next-show">next show</a>
-            <a href="#spotlight">spotlight</a>
-            <a href="#gallery">gallery</a>
+            <a href="home.html#next-show">next show</a>
+            <a href="home.html#spotlight">spotlight</a>
+            <a href="home.html#gallery">gallery</a>
             <a href="faq.html">faq</a>
             <a href="volunteer.html">volunteer</a>
         </nav>
@@ -200,7 +207,7 @@
 
     <!-- FOOTER (same as the other pages) -->
     <footer class="footer">
-        <div class="logo"></div>
+        <a href="home.html"> <img src="../stickers/logo/LOGO.png" alt="Current logo" class="logo"></a>
         <nav class="footer-links">
             <a href="faq.html">faq</a>
             <a href="volunteer.html">volunteer</a>
@@ -209,10 +216,15 @@
         </nav>
         <p>Student-led · Vancouver, BC</p>
     </footer>
+    <script>
+        const hamburger = document.querySelector(".hamburger");
+        const navLinks = document.querySelector(".nav-links");
 
-</body>
-
-</html>
+        hamburger.addEventListener("click", () => {
+            const isOpen = navLinks.classList.toggle("open");
+            hamburger.setAttribute("aria-expanded", isOpen);
+        });
+    </script>
 </body>
 
 </html>

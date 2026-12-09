@@ -11,18 +11,23 @@
 
 <body>
 
-    <header class="header">
-        <div class="logo"></div>
+  <header class="header">
+        <a href="home.html"> <img src="../stickers/logo/LOGO.png" alt="Current logo" class="logo"></a>
 
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-        <nav class="nav-links" id="site-nav">
-            <a href="#">next show</a>
-            <a href="#">spotlight</a>
-            <a href="#">gallery</a>
+        <nav class="nav-links">
+            <a href="home.html#next-show">next show</a>
+            <a href="home.html#spotlight">spotlight</a>
+            <a href="home.html#gallery">gallery</a>
             <a href="faq.html">faq</a>
             <a href="volunteer.html">volunteer</a>
         </nav>
-        <button type="button" class="btn-navy">rsvp next event</button>
+        <a href="#next-show" class="btn-navy">rsvp next event</a>
     </header>
 
 
@@ -32,6 +37,8 @@
             <h1 class="faq-title">The <br> faq</h1>
             <p>Everything you need to know before your first current experience.</p>
             <p>Still stuck? Message us at @current.yvr.</p>
+            <img src="../stickers/event/event-pic-05.png" alt="polaroid of a crowd of people at a concert"
+                class="img-faq">
         </section>
 
         <section class="faq-container">
@@ -142,7 +149,7 @@
                 <div class="faq-answer" id="faq-6">
                     <div class="faq-answer-inner">
                         <p>We're always interested in collaborating with brands, organizations, and people who care
-                         about
+                            about
                             music, culture, and community. If that sounds like you, let's talk.</p>
                     </div>
                 </div>
@@ -153,7 +160,7 @@
     </main>
 
     <footer class="footer">
-        <div class="logo"></div>
+        <a href="home.html"> <img src="../stickers/logo/LOGO.png" alt="Current logo" class="logo"></a>
         <nav class="footer-links">
             <a href="faq.html">faq</a>
             <a href="volunteer.html">volunteer</a>
@@ -183,6 +190,15 @@
             });
         });
         // Claude: end
+
+         
+        const hamburger = document.querySelector(".hamburger");
+        const navLinks = document.querySelector(".nav-links");
+
+        hamburger.addEventListener("click", () => {
+            const isOpen = navLinks.classList.toggle("open");
+            hamburger.setAttribute("aria-expanded", isOpen);
+        });
     </script>
 </body>
 

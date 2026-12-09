@@ -19,6 +19,7 @@
     flex-direction: column;
     gap: 22px;
 }
+
 .faq-item {
     display: flex;
     padding: 26px 0;
@@ -101,15 +102,22 @@
     background: var(--cool-pink);
 }
 
+.img-faq {
+    height: 400px;
+    transform: rotate(2.705deg);
+}
+
 @media (max-width: 1024px) {
     .faq-content {
         flex-direction: column;
     }
+
     .content-left {
         align-items: center;
         text-align: center;
     }
-     .header button{
+
+    .header button {
         display: none;
     }
 }

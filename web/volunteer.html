@@ -13,15 +13,22 @@
 <body>
 
     <header class="header">
-        <div class="logo"></div>
+        <a href="home.html"> <img src="../stickers/logo/LOGO.png" alt="Current logo" class="logo"></a>
+
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
         <nav class="nav-links">
-            <a href="#">next show</a>
-            <a href="#">spotlight</a>
-            <a href="#">gallery</a>
+            <a href="home.html#next-show">next show</a>
+            <a href="home.html#spotlight">spotlight</a>
+            <a href="home.html#gallery">gallery</a>
             <a href="faq.html">faq</a>
             <a href="volunteer.html">volunteer</a>
         </nav>
-        <button type="button" class="btn-navy">rsvp next event</button>
+        <a href="#next-show" class="btn-navy">rsvp next event</a>
     </header>
 
 
@@ -31,10 +38,14 @@
             <h1 class="volunteer-title">Join the<br>crew</h1>
             <p>Help us set up, run the door, shoot photos or spread the word. <br> Volunteers get in free and meet the
                 music before anyone else.</p>
-
-            <div class="placeholder-volunteer">
-
+            <div class="polaroid-wrap">
+                <img src="../stickers/event/event-pic-02.png" class="img-volunteer" />
+                <div class="ticket">
+                    <span>FREE ENTRY</span>
+                </div>
             </div>
+
+
         </section>
 
         <section class="content-right">
@@ -99,7 +110,7 @@
     </main>
 
     <footer class="footer">
-        <div class="logo"></div>
+        <a href="home.html"> <img src="../stickers/logo/LOGO.png" alt="Current logo" class="logo"></a>
         <nav class="footer-links">
             <a href="faq.html">faq</a>
             <a href="volunteer.html">volunteer</a>
@@ -109,7 +120,15 @@
         <p>Student-led · Vancouver, BC</p>
     </footer>
 
+    <script>
+        const hamburger = document.querySelector(".hamburger");
+        const navLinks = document.querySelector(".nav-links");
 
+        hamburger.addEventListener("click", () => {
+            const isOpen = navLinks.classList.toggle("open");
+            hamburger.setAttribute("aria-expanded", isOpen);
+        });
+    </script>
 
 </body>
 

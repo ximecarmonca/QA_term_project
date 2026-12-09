@@ -138,12 +138,43 @@ form {
 }
 
 
-.placeholder-volunteer {
-    background-color: grey;
+.img-volunteer {
+    width: 400px;
     height: 400px;
-    width: 440px;
-    transform: rotate(-3deg);
+    transform: rotate(-8.716deg);
+    aspect-ratio: 1/1;
 
+}
+
+.ticket {
+    position: absolute;
+    right: -50px;
+    bottom: 30px;
+    background: var(--grey);
+    border: 2px solid var(--black);
+    border-radius: 10px;
+    padding: 6px;
+    transform: rotate(6deg);
+
+}
+
+.ticket span {
+
+    display: block;
+    border: 2px dashed var(--black);
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+
+}
+
+.polaroid-wrap {
+    position: relative;
+    width: 320px;
+    margin: 40px auto;
 }
 
 @media (max-width: 1280px) {
@@ -176,7 +207,7 @@ form {
         text-align: center;
     }
 
-    .placeholder-volunteer {
+    .img-volunteer {
         height: 400px;
     }
 }
