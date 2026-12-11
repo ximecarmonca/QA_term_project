@@ -131,6 +131,15 @@ form {
 }
 
 
+/* thank you message after the form is sent */
+.form-msg {
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--navy);
+    min-height: 1.2em;
+}
+
 .form-bottom {
     display: flex;
     gap: 1rem;

@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Current | Volunteer</title>
+    <meta name="description" content="Join the Current crew. Volunteer at pop up music shows in Vancouver: door, setup, photo and video, social media and more.">
+    <link rel="icon" type="image/png" href="../stickers/logo/favicon.png">
     <link rel="stylesheet" href="../css/volunteer.css">
     <link rel="stylesheet" href="../css/global.css">
 
@@ -28,7 +30,7 @@
             <a href="faq.html">faq</a>
             <a href="volunteer.html">volunteer</a>
         </nav>
-        <a href="#next-show" class="btn-navy">rsvp next event</a>
+        <a href="home.html#next-show" class="btn-navy">rsvp next event</a>
     </header>
 
 
@@ -39,7 +41,7 @@
             <p>Help us set up, run the door, shoot photos or spread the word. <br> Volunteers get in free and meet the
                 music before anyone else.</p>
             <div class="polaroid-wrap">
-                <img src="../stickers/event/event-pic-02.png" class="img-volunteer" />
+                <img src="../stickers/event/event-pic-02.webp" class="img-volunteer" />
                 <div class="ticket">
                     <span>FREE ENTRY</span>
                 </div>
@@ -60,8 +62,8 @@
                     <div class="form-input-top">
 
                         <div class="input-section">
-                            <label for="name" class="input-label">Name</label>
-                            <input type="text" id="name" name="name">
+                            <label for="name" class="input-label">Name *</label>
+                            <input type="text" id="name" name="name" required>
                         </div>
 
                         <div class="input-section">
@@ -71,8 +73,8 @@
                     </div>
 
                     <div class="input-section-single">
-                        <label class="input-label" for="email">Email</label>
-                        <input type="email" id="email" name="email">
+                        <label class="input-label" for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
                     </div>
                     <div class="input-section-single">
                         <label for="school" class="input-label">School / Program (Optional)</label>
@@ -104,6 +106,7 @@
                         <p class="note">we’ll email you before the next show</p>
                     </div>
 
+                    <p class="form-msg" id="form-msg" aria-live="polite"></p>
                 </form>
             </div>
         </section>
@@ -114,8 +117,8 @@
         <nav class="footer-links">
             <a href="faq.html">faq</a>
             <a href="volunteer.html">volunteer</a>
-            <a href="#">@current.yvr</a>
-            <a href="#">contact</a>
+            <a href="https://www.instagram.com/current.yvr/" target="_blank" rel="noopener">@current.yvr</a>
+            <a href="mailto:hello@currentyvr.ca">contact</a>
         </nav>
         <p>Student-led · Vancouver, BC</p>
     </footer>
@@ -127,6 +130,22 @@
         hamburger.addEventListener("click", () => {
             const isOpen = navLinks.classList.toggle("open");
             hamburger.setAttribute("aria-expanded", isOpen);
+        });
+
+        // volunteer form: name and email are required, then show a thank you message
+        const volunteerForm = document.querySelector(".form-card form");
+        const formMsg = document.querySelector("#form-msg");
+
+        volunteerForm.addEventListener("submit", (event) => {
+            event.preventDefault();   // stops the page from reloading
+
+            if (!volunteerForm.checkValidity()) {
+                volunteerForm.reportValidity();   // shows which field is missing
+                return;
+            }
+
+            formMsg.textContent = "Thanks for signing up! We'll email you before the next show.";
+            volunteerForm.reset();
         });
     </script>
 

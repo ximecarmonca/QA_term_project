@@ -6,6 +6,7 @@
    full width coloured sections, so each section gets its own padding */
 main.home {
     padding: 0;
+    overflow-x: clip;   /* stops the ticket sticker from making the page scroll sideways */
     color: var(--black);   /* global.css never sets a text colour, so set one here */
 }
 
@@ -76,6 +77,16 @@ main.home {
 /* header button is now a link */
 .header a.btn-navy {
     text-decoration: none;
+}
+
+
+/* small section labels (were h4, now h2 so the headings go in order) */
+.eyebrow {
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 1rem;
+    margin: 0;
 }
 
 
@@ -369,6 +380,16 @@ main.home {
 .signup-link {
     color: var(--warm-pink);
     font-family: "Sofia Sans Condensed", sans-serif;
+}
+
+
+/* thank you message after signing up */
+.signup-msg {
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--warm-pink);
+    min-height: 1.2em;
 }
 
 
