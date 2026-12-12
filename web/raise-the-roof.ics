@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Current//Raise the Roof//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:raise-the-roof-20270108@current.yvr
+DTSTAMP:20261210T000000Z
+DTSTART:20270109T030000Z
+DTEND:20270109T070000Z
+SUMMARY:Current: Raise the Roof
+DESCRIPTION:Headliner Cleo Sterling with openers Krys K and Meralina. Doors at 7. Cover $15\, 19+. The address is revealed on show day.
+LOCATION:Kitsilano\, Vancouver (address revealed on show day)
+END:VEVENT
+END:VCALENDAR

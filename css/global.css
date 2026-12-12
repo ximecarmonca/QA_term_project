@@ -235,6 +235,12 @@ textarea {
         gap: 16px;
     }
 
+    /* let the footer links wrap so they don't push past the screen edge */
+    .footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
     .header {
         flex-wrap: wrap;
     }

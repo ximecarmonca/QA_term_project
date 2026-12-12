@@ -4,19 +4,245 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Current</title>
+    <title>Current | Home</title>
+    <meta name="description" content="Current throws pop up shows and listening parties for underground and emerging artists across BC. Secret locations, new music, Vancouver.">
+    <link rel="icon" type="image/png" href="stickers/logo/favicon.png">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/home.css">
 </head>
 
 <body>
 
-    <ul>
-        <li><a href="web/home.html">Volunteer page</a></li>
-        <li><a href="web/volunteer.html">Volunteer page</a></li>
-        <li><a href="web/faq.html">FAQ page</a></li>
-    </ul>
+    <!-- NAV (same as the other pages) -->
+      <header class="header">
+        <a href="index.html"> <img src="stickers/logo/LOGO.png" alt="Current logo" class="logo"></a>
+
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links">
+            <a href="#next-show">next show</a>
+            <a href="#spotlight">spotlight</a>
+            <a href="#gallery">gallery</a>
+            <a href="web/faq.html">faq</a>
+            <a href="web/volunteer.html">volunteer</a>
+        </nav>
+            <a href="#next-show" class="btn-navy">rsvp next event</a>
+    </header>
 
 
+    <main class="home">
 
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-left">
+                <h1 class="home-title">We throw<span class="home-sub">the parties that you</span>wanna be at</h1>
+                <p>We fill spaces that help great music find its people. Pop-up shows and listening parties for
+                    underground and emerging artists across BC.</p>
+                <div class="hero-buttons">
+                    <a href="#next-show" class="btn-navy">experience it</a>
+                    <a href="#spotlight" class="btn-outline">this month's artist</a>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <img class="hero-photo" src="../stickers/current-hero-pic.webp" alt="Crowd surfer at a Current show">
+                <img class="sticker sticker-ticket" src="stickers/stickers/ticket-sticker.webp"
+                    alt="Ticket: Vancouver, BC, Winter 2027, admit one">
+                <img class="sticker sticker-verified" src="stickers/stickers/vus-sticker.webp"
+                    alt="Verified underground sound">
+            </div>
+        </section>
+
+
+        <!-- GENRES -->
+        <section class="genres">
+            <h2 class="eyebrow">Genres we cover</h2>
+            <div class="genre-row">
+                <img src="stickers/stickers/rap-sticker.png" alt="Rap">
+                <img src="stickers/stickers/hiphop-sticker.png" alt="Hip hop">
+                <img src="stickers/stickers/rock-sticker.png" alt="Rock">
+                <img src="stickers/stickers/rnb-sticker.png" alt="RnB">
+                <img src="stickers/stickers/indie-sticker.png" alt="Indie">
+                <img src="stickers/stickers/hyperpop-sticker.png" alt="Hyper pop">
+            </div>
+        </section>
+
+        <section class="bar">
+            <h2 class="eyebrow">This month's Current experience</h2>
+        </section>
+
+
+        <!-- ARTIST SPOTLIGHT -->
+        <section class="feature" id="spotlight">
+            <div class="feature-row">
+                <div class="feature-photo">
+                    <img src="stickers/artist/artist-pic.webp" alt="Cleo Sterling">
+                </div>
+
+                <div class="feature-info">
+                    <span class="tag">✦ This month's artist spotlight ✦</span>
+                    <h2 class="section-title">Cleo Sterling</h2>
+                    <div class="meta">
+                        <span>From: Pitt Meadows, BC</span>
+                    </div>
+                    <p>Born and raised in Pitt Meadows, Cleo Sterling writes songs that turn bedroom confessions
+                        into sharp lyrics, hazy guitars, and songs that linger long after they've ended.</p>
+                    <div class="pills">
+                        <span class="pill pill-pink">✦ Alternative ✦</span>
+                        <span class="pill pill-blue">✦ Indie rock ✦</span>
+                    </div>
+                    <div class="feature-buttons">
+                        <a href="https://open.spotify.com/search/Cleo%20Sterling" class="btn-pink" target="_blank" rel="noopener">listen now</a>
+                        <a href="https://www.instagram.com/current.yvr/" class="btn-outline" target="_blank" rel="noopener">instagram</a>
+                    </div>
+                </div>
+
+                <div class="feature-side">
+                    <h3>Field notes:</h3>
+                    <ul>
+                        <li>Catch them live: Jan 8</li>
+                    </ul>
+                    <img class="side-sticker" src="stickers/stickers/indie-sticker.png" alt="">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- NEXT EVENT -->
+        <section class="feature" id="next-show">
+            <div class="feature-row">
+                <div class="feature-photo">
+                    <img src="stickers/event/event-location-pic.webp" alt="Map of Vancouver">
+                    <p class="stamp">See the location day of</p>
+                </div>
+
+                <div class="feature-info">
+                    <span class="tag">✦ Next show ✦</span>
+                    <h2 class="section-title">Raise the roof</h2>
+                    <div class="meta">
+                        <span>Kitsilano, Vancouver</span>
+                        <span>Fri, Jan 8 · Doors @7</span>
+                    </div>
+                    <p>A hidden room in Kits. Low lights, loud speakers, and just a room filled with cool people.
+                        The address stays under wraps until show day. Trust us, it'll be worth the wait.</p>
+                    <div class="pills">
+                        <span class="pill pill-pink">✦ Late night show ✦</span>
+                        <span class="pill pill-blue">✦ Indoor ✦</span>
+                    </div>
+                    <div class="feature-buttons">
+                        <a href="#signup" class="btn-pink">rsvp</a>
+                        <a href="raise-the-roof.ics" class="btn-outline" download>add to calendar</a>
+                    </div>
+                </div>
+
+                <div class="feature-side">
+                    <h3>Field notes:</h3>
+                    <ul>
+                        <li>Headliner: Cleo Sterling</li>
+                        <li>Openers: Krys K, Meralina</li>
+                        <li>Cover: $15 · 19+</li>
+                        <li>Bring: a disposable camera, byob and good energy</li>
+                    </ul>
+                    <div class="spots">
+                        <p>spots left</p>
+                        <div class="spots-circle">8!</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PREVIOUS SHOWS -->
+        <section class="bar">
+            <h2 class="eyebrow">Previous Current experiences</h2>
+        </section>
+
+        <section class="gallery" id="gallery">
+            <div class="gallery-row">
+                <img src="stickers/event/event-pic-01.webp" alt="Dancing crowd">
+                <img src="stickers/event/event-pic-02.webp" alt="Packed room under the lights">
+                <img src="stickers/event/event-pic-03.webp" alt="Crowd in motion">
+                <img src="stickers/event/event-pic-04.webp" alt="DJ at the decks">
+                <img src="stickers/event/event-pic-05.webp" alt="Crowd with phones up">
+                <img src="stickers/event/event-pic-06.webp" alt="Friends at the show">
+            </div>
+        </section>
+
+
+        <!-- SPONSORS -->
+        <section class="sponsors">
+            <h2 class="eyebrow">Made possible by</h2>
+            <div class="sponsor-row">
+                <img src="stickers/sponsors/td-sponsor.webp" alt="TD">
+                <img src="stickers/sponsors/redbull-sponsor.webp" alt="Red Bull">
+                <img src="stickers/sponsors/long-mcquade-sponsor.webp" alt="Long &amp; McQuade">
+            </div>
+        </section>
+
+
+        <!-- SIGN UP (navy) -->
+        <section class="signup" id="signup">
+            <div class="signup-left">
+                <h2 class="section-title">Don't miss<br>the drop.</h2>
+                <p>Secret locations, new artists and first dibs on tickets, once a month.</p>
+                <span class="no-spam">No spam, promise</span>
+            </div>
+
+            <form class="signup-form">
+                <label for="signup-email">EMAIL</label>
+                <div class="signup-field">
+                    <input type="email" id="signup-email" name="email" placeholder="you@email.com" required>
+                    <button type="submit" class="btn-pink">sign up</button>
+                </div>
+                <p class="signup-link">first dibs on tickets, every month →</p>
+                <p class="signup-msg" id="signup-msg" aria-live="polite"></p>
+            </form>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER (same as the other pages) -->
+    <footer class="footer">
+        <a href="index.html">  <img src="stickers/logo/LOGO.png" alt="Current logo" class="logo"></a>
+        <nav class="footer-links">
+            <a href="web/faq.html">faq</a>
+            <a href="web/volunteer.html">volunteer</a>
+            <a href="https://www.instagram.com/current.yvr/" target="_blank" rel="noopener">@current.yvr</a>
+            <a href="mailto:hello@currentyvr.ca">contact</a>
+        </nav>
+        <p>Student-led · Vancouver, BC</p>
+    </footer>
+    <script>
+        const hamburger = document.querySelector(".hamburger");
+        const navLinks = document.querySelector(".nav-links");
+
+        hamburger.addEventListener("click", () => {
+            const isOpen = navLinks.classList.toggle("open");
+            hamburger.setAttribute("aria-expanded", isOpen);
+        });
+
+        // email signup: check the email, then show a thank you message
+        // (no mailing list is connected yet, so the email isn't saved anywhere)
+        const signupForm = document.querySelector(".signup-form");
+        const signupMsg = document.querySelector("#signup-msg");
+
+        signupForm.addEventListener("submit", (event) => {
+            event.preventDefault();   // stops the page from reloading
+
+            if (!signupForm.checkValidity()) {
+                signupForm.reportValidity();   // shows the browser's error bubble
+                return;
+            }
+
+            signupMsg.textContent = "You're on the list! Watch your inbox for the next drop.";
+            signupForm.reset();
+        });
+    </script>
 </body>
 
 </html>
